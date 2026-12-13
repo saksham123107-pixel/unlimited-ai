@@ -2,6 +2,17 @@
 
 **Unlimited AI** is a production-ready Anthropic-compatible AI gateway that provides unlimited access to Z.ai models through a secure, scalable, and feature-rich API proxy. This gateway allows you to use Anthropic-compatible clients with Z.ai models without any API key management hassles.
 
+## ⚠️ Disclaimer – Educational Use Only
+
+This project is published **for learning and educational purposes only**. It is a study project about API gateways, proxying, streaming and load balancing. It is **not** made to harm anyone, to abuse any service, or to break any rules.
+
+- **Backend:** it talks to the **Z.ai SDK / Z.ai API** with credentials that **you** provide. It does not use any other hidden backend.
+- **Your keys stay yours:** API keys and settings stay in your own local database, config file or environment variables. The gateway only sends them to the upstream endpoint that **you** configure.
+- **No credential stealing:** the code does not collect, scrape, log to a third party, or share API keys, tokens or passwords. There is no hidden telemetry or key harvesting.
+- **No warranty:** the software is provided "as is". You use it at your own risk and you are responsible for following the terms of service of any provider you connect it to.
+
+If you do not agree with these points, do not use this project.
+
 ## 🚀 Features
 
 ### Core API
