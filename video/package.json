@@ -1,0 +1,15 @@
+{
+  "name": "prime-ai-launch-video",
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.0",
+    "@remotion/google-fonts": "4.0.0",
+    "react": "^19",
+    "react-dom": "^19",
+    "remotion": "4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "typescript": "^5"
+  }
+}

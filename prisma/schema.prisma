@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model ApiKey {
+  id           String       @id @default(cuid())
+  name         String
+  key          String       @unique
+  prefix       String
+  plan         String       @default("free")
+  rateLimitRpm Int          @default(10)
+  revoked      Boolean      @default(false)
+  createdAt    DateTime     @default(now())
+  lastUsedAt   DateTime?
+  logs         RequestLog[]
+}
+
+model Setting {
+  id    String @id @default(cuid())
+  key   String @unique
+  value String
+}
+
+model RequestLog {
+  id           String   @id @default(cuid())
+  keyId        String?
+  keyName      String?
+  endpoint     String
+  model        String?
+  stream       Boolean  @default(false)
+  inputTokens  Int      @default(0)
+  outputTokens Int      @default(0)
+  durationMs   Int      @default(0)
+  status       String   @default("ok")
+  error        String?
+  createdAt    DateTime @default(now())
+  apiKey       ApiKey?  @relation(fields: [keyId], references: [id], onDelete: SetNull)
+}
