@@ -6,7 +6,7 @@
 
 This project is published **for learning and educational purposes only**. It is a study project about API gateways, proxying, streaming and load balancing. It is **not** made to harm anyone, to abuse any service, or to break any rules.
 
-- **Backend:** it talks to the **Z.ai SDK / Z.ai API** with credentials that **you** provide. It does not use any other hidden backend.
+- **Backend:** the main backend is the **Z.ai SDK / Z.ai API**, with credentials that **you** provide. The repo also has optional relay modules for DeepSeek and for an Ollama-compatible URL. They start only when you configure them. There is no hidden backend.
 - **Your keys stay yours:** API keys and settings stay in your own local database, config file or environment variables. The gateway only sends them to the upstream endpoint that **you** configure.
 - **No credential stealing:** the code does not collect, scrape, log to a third party, or share API keys, tokens or passwords. There is no hidden telemetry or key harvesting.
 - **No warranty:** the software is provided "as is". You use it at your own risk and you are responsible for following the terms of service of any provider you connect it to.
